@@ -3,7 +3,7 @@ title: "AI 시대에 개발을 처음 입문한다면"
 tags:
   - mac
 image: ./assets/banner.png
-date: 2026-11-03 20:38:27
+date: 2026-11-29 13:55:27
 series: mac
 draft: false
 ---
