@@ -3,7 +3,7 @@ title: "Claws Layer 경험하기"
 tags:
   - mac
 image: ./assets/banner.png
-date: 2026-11-05 18:30:27
+date: 2026-11-30 20:07:27
 series: mac
 draft: false
 ---
