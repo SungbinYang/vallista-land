@@ -3,7 +3,7 @@ title: "[IntelliJ] 소개"
 tags:
   - IDE
 image: ./assets/banner.png
-date: 2026-11-09 21:55:27
+date: 2026-12-04 19:52:27
 series: IntelliJ
 draft: false
 ---
