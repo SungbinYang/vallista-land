@@ -3,7 +3,7 @@ title: "[IntelliJ] 코드 Edit"
 tags:
   - IDE
 image: ./assets/banner.png
-date: 2026-11-10 20:35:27
+date: 2026-12-04 20:41:27
 series: IntelliJ
 draft: false
 ---
