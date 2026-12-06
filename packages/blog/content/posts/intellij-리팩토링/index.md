@@ -3,7 +3,7 @@ title: "[IntelliJ] 리팩토링"
 tags:
   - IDE
 image: ./assets/banner.png
-date: 2026-11-14 14:17:27
+date: 2026-12-06 11:50:27
 series: IntelliJ
 draft: false
 ---
